@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Carros</title>
+</head>
+<body>
+    <h1>Lista de Carros</h1>
+    <a href="/carros/create">Agregar Nuevo Carro</a>
+    <ul>
+        <% carros.forEach(carro => { %>
+            <li>
+                <a href="/carros/<%= carro.id %>">
+                    ID: <%= carro.id %>, Marca: <%= carro.marca %>
+                </a>
+            </li>
+        <% }); %>
+    </ul>
+</body>
+</html>
